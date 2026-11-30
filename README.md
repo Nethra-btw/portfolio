@@ -1,4 +1,4 @@
-# Nethra S. — Digital Portfolio
+# Nethra SS. — Digital Portfolio
 ## EdBytes Full Stack Development Internship — Milestone 2
 
 A responsive, high-craft personal portfolio website built with semantic HTML5, modern CSS3, and vanilla JavaScript. Featuring an editorial Y2K aesthetic, custom interactive card decks, a Donald Knuth interactive quote, a 3D profile cube experience, and dedicated About and Projects sections tailored for EdBytes Milestone 2.
