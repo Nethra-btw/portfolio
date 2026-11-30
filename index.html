@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#171719">
+    <title>Nethra SS. — Digital Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-ready">
+
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+
+    <main class="page">
+
+        <!-- STATIC CHROME-STYLE Y2K STARS -->
+        <div class="starfield" aria-hidden="true">
+            <span class="y2k-star star-a">✦</span>
+            <span class="y2k-star star-b">✧</span>
+            <span class="y2k-star star-c">✶</span>
+            <span class="y2k-star star-d">✦</span>
+            <span class="y2k-star star-e">✧</span>
+            <span class="y2k-star star-f">✶</span>
+        </div>
+
+        <!-- HEADER -->
+        <header class="topbar">
+            <a href="#top" class="logo" aria-label="Back to top">N<span>.</span></a>
+            <nav class="topbar-nav" aria-label="Primary navigation">
+                <a href="#about">ABOUT</a>
+                <a href="#projects">PROJECTS</a>
+                <a href="#contact">CONTACT</a>
+            </nav>
+            <span class="topbar-date">VOL. 01 / 2026</span>
+        </header>
+
+        <!-- INTRODUCTION -->
+        <section class="intro" id="top">
+            <div class="intro-label">
+                <span>THE PERSON BEHIND THE PIXELS.</span>
+                <span>COIMBATORE, INDIA</span>
+            </div>
+
+            <div class="intro-main">
+                <h1>
+                    <span class="headline-line">Hello,</span>
+                    <span class="headline-line">I'm <em>Nethra.</em></span>
+                </h1>
+
+                <div class="intro-side">
+                    <span class="intro-star">✳</span>
+                    <p>A curious mind somewhere between design and technology.</p>
+                    <span class="intro-edition">A DIGITAL SELF PORTRAIT<br>ISSUE NO. 001</span>
+                </div>
+            </div>
+
+            <div class="intro-bottom">
+                <span>DESIGNING THOUGHTS.</span>
+                <span>BUILDING IDEAS.</span>
+                <span>EXPLORING THE IN-BETWEEN.</span>
+            </div>
+        </section>
+
+        <!-- THREE IDENTITY CARDS -->
+        <section class="deck-section">
+            <div class="deck-heading">
+                <span>THREE SIDES OF ME.</span>
+                <span>SELECT A CARD TO EXPLORE ↘</span>
+            </div>
+
+            <div class="deck-stage" id="cardDeck">
+                <!-- DESIGNER -->
+                <article class="deck-card designer-card">
+                    <button class="card-cover" aria-expanded="false" aria-label="Open Designer card">
+                        <img src="assets/designer.jpeg" alt="Designer portrait">
+                        <span class="card-top">N. / 001</span>
+                        <span class="card-star">✳</span>
+                        <span class="card-bottom">
+                            <span>01 — THE VISUAL THINKER</span>
+                            <strong>DESIGNER.</strong>
+                            <span>OPEN CARD ↗</span>
+                        </span>
+                    </button>
+                    <div class="card-details">
+                        <span class="detail-label">01 / DESIGN &amp; EXPERIENCE</span>
+                        <h2>Making digital things <em>feel something.</em></h2>
+                        <p>I'm interested in UI/UX design, visual storytelling, typography and thoughtful layouts. I love exploring how visuals and interactions can turn ordinary interfaces into meaningful experiences.</p>
+                        <div class="detail-tags">
+                            <span>UI / UX</span><span>FIGMA</span><span>TYPOGRAPHY</span><span>VISUAL STORYTELLING</span>
+                        </div>
+                        <div class="detail-footer">CURRENTLY LEARNING &amp; EXPERIMENTING</div>
+                    </div>
+                </article>
+
+                <!-- DEVELOPER -->
+                <article class="deck-card developer-card">
+                    <button class="card-cover" aria-expanded="false" aria-label="Open Developer card">
+                        <img src="assets/developer.jpeg" alt="Developer portrait">
+                        <span class="card-top">N. / 002</span>
+                        <span class="card-star">✳</span>
+                        <span class="card-bottom">
+                            <span>02 — THE BUILDER</span>
+                            <strong>DEVELOPER.</strong>
+                            <span>OPEN CARD ↗</span>
+                        </span>
+                    </button>
+                    <div class="card-details">
+                        <span class="detail-label">02 / CODE &amp; DEVELOPMENT</span>
+                        <h2>Turning ideas <em>into reality.</em></h2>
+                        <p>Exploring front-end development through HTML, CSS and JavaScript. Interested in full-stack development, building functional websites and understanding what happens behind the interface.</p>
+                        <div class="detail-tags">
+                            <span>HTML</span><span>CSS</span><span>JAVASCRIPT</span><span>FULL STACK</span>
+                        </div>
+                        <div class="detail-footer">BUILDING THINGS, ONE LINE AT A TIME</div>
+                    </div>
+                </article>
+
+                <!-- EXPLORER -->
+                <article class="deck-card explorer-card">
+                    <button class="card-cover" aria-expanded="false" aria-label="Open Explorer card">
+                        <img src="assets/explorer.jpeg" alt="Explorer portrait">
+                        <span class="card-top">N. / 003</span>
+                        <span class="card-star">✳</span>
+                        <span class="card-bottom">
+                            <span>03 — THE CURIOUS ONE</span>
+                            <strong>EXPLORER.</strong>
+                            <span>OPEN CARD ↗</span>
+                        </span>
+                    </button>
+                    <div class="card-details">
+                        <span class="detail-label">03 / IDEAS &amp; EXPERIMENTS</span>
+                        <h2>Curiosity has <em>no boundaries.</em></h2>
+                        <p>A collection of unfinished ideas, creative coding experiments and things I'm curious about. Always exploring new technologies, learning unfamiliar things and experimenting with possibilities.</p>
+                        <div class="detail-tags">
+                            <span>CREATIVE CODING</span><span>EXPERIMENTS</span><span>NEW IDEAS</span>
+                        </div>
+                        <div class="detail-footer">ALWAYS A WORK IN PROGRESS</div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- CARD NAVIGATION -->
+            <div class="deck-controls" id="deckControls">
+                <button id="previousCard" type="button">← BACK</button>
+                <span id="cardCounter" aria-live="polite">SELECT A CARD / 01 — 03</span>
+                <button id="nextCard" type="button">NEXT →</button>
+                <button id="closeDeck" type="button">× CLOSE</button>
+            </div>
+        </section>
+
+        <!-- SMALL INTERACTIVE QUOTE -->
+        <section class="quote-section" aria-labelledby="quoteHeading">
+            <div class="quote-meta">
+                <span id="quoteHeading">A THOUGHT I KEEP.</span>
+                <span>NOTE NO. 001 / ART × LOGIC</span>
+            </div>
+            <div class="quote-layout">
+                <span class="quote-mark" aria-hidden="true">“</span>
+                <p class="scatter-quote" id="scatterQuote" aria-label="Science is what we understand well enough to explain to a computer; art is everything else.">Science is what we understand well enough to explain to a computer; art is everything else.</p>
+                <div class="quote-author">— DONALD KNUTH</div>
+                <div class="quote-note">A LITTLE SPACE FOR THE THINGS THAT DON'T FIT INTO CODE.</div>
+            </div>
+        </section>
+
+        <!-- INTERACTIVE 3D PROFILE CUBE -->
+        <section class="about-cube-section" id="about" aria-labelledby="aboutTitle">
+            <div class="about-heading">
+                <div class="about-heading-meta"><span>ABOUT ME</span><span>PROFILE / 004</span></div>
+                <h2 id="aboutTitle">Beyond the <em>surface.</em></h2>
+                <div class="about-bio">
+                    <p class="about-intro-copy">
+                        I am <strong>Nethra SS</strong>, a B.E. Computer Science and Engineering student at Sri Shakthi College of Engineering and Technology, Coimbatore, currently working on strengthening my <strong>Full Stack Development and UI/UX skills</strong>. Driven by an interest in web development, programming, and building practical technology solutions, I focus on turning thoughtful ideas into functional, human-centered digital experiences.
+                    </p>
+                </div>
+            </div>
+            <div class="cube-experience">
+                <div class="cube-scene" aria-label="Interactive 3D profile cube">
+                    <div class="about-cube" id="aboutCube">
+                        <button class="cube-face cube-front" data-face="education" aria-label="Open Education">
+                            <span class="cube-face-index">01 / THE FOUNDATION</span><span class="cube-face-symbol">✳</span><strong>EDU<br><em>CATION</em></strong><span class="cube-face-hint">TAP TO EXPLORE ↗</span>
+                        </button>
+                        <button class="cube-face cube-right" data-face="skills" aria-label="Open Skills">
+                            <span class="cube-face-index">02 / THE TOOLKIT</span><span class="cube-face-symbol">⌘</span><strong>SKI<br><em>LLS</em></strong><span class="cube-face-hint">TAP TO EXPLORE ↗</span>
+                        </button>
+                        <button class="cube-face cube-back" data-face="interests" aria-label="Open Interests">
+                            <span class="cube-face-index">03 / THE CURIOSITY</span><span class="cube-face-symbol">✧</span><strong>INTER<br><em>ESTS</em></strong><span class="cube-face-hint">TAP TO EXPLORE ↗</span>
+                        </button>
+                        <button class="cube-face cube-left" data-face="projects" aria-label="Open Projects">
+                            <span class="cube-face-index">04 / THE WORK</span><span class="cube-face-symbol">↗</span><strong>PRO<br><em>JECTS</em></strong><span class="cube-face-hint">TAP TO EXPLORE ↗</span>
+                        </button>
+                        <div class="cube-face cube-top" aria-hidden="true"><span>N.</span><small>MADE OF IDEAS</small></div>
+                        <div class="cube-face cube-bottom" aria-hidden="true"><span>✦</span></div>
+                    </div>
+                </div>
+                <div class="cube-controls">
+                    <button type="button" id="cubePrev" aria-label="Rotate cube left">←</button>
+                    <span id="cubeFaceCounter" aria-live="polite">01 / 04 <i>EDUCATION</i></span>
+                    <button type="button" id="cubeNext" aria-label="Rotate cube right">→</button>
+                </div>
+                <p class="cube-instruction">USE THE ARROWS OR YOUR KEYBOARD · CLICK A FACE TO OPEN IT</p>
+            </div>
+            <div class="cube-detail-backdrop" id="cubeDetailBackdrop" aria-hidden="true">
+                <article class="cube-detail" role="dialog" aria-modal="true" aria-labelledby="cubeDetailTitle">
+                    <button class="cube-detail-close" id="cubeDetailClose" type="button" aria-label="Close details">×</button>
+                    <span class="cube-detail-kicker" id="cubeDetailKicker">01 / THE FOUNDATION</span>
+                    <h3 id="cubeDetailTitle">Education</h3>
+                    <div id="cubeDetailContent" class="cube-detail-content"></div>
+                </article>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION (EDBYTES REQUIREMENT 2) -->
+        <section class="projects-section" id="projects" aria-labelledby="projectsTitle">
+            <div class="projects-heading">
+                <span>FEATURED WORK &amp; EXPERIMENTS</span>
+                <span>PROJECTS / 005 ↘</span>
+            </div>
+            <div class="projects-title-row">
+                <h2 class="projects-title" id="projectsTitle">Crafted &amp; <em>built.</em></h2>
+                <p class="projects-aside">Selected technology prototypes and software solutions bridging design and code.</p>
+            </div>
+            <div class="projects-grid">
+                <!-- VoiceLink Project Card (Mandatory Requirement) -->
+                <article class="project-card card" id="voicelinkCard">
+                    <div class="project-card-header">
+                        <span class="project-tag">STUDENT PROTOTYPE</span>
+                        <span class="project-badge">01</span>
+                    </div>
+                    <h3 class="project-name">VoiceLink – Multilingual Communication Platform</h3>
+                    <p class="project-desc">A web-based communication platform designed to help people communicate across language barriers through speech and text translation. It features bi-directional speech-to-text and text-to-speech translation, emergency assistance capabilities that operate even when offline, and a dedicated set of fallback emergency texts to ensure critical messages can always be shared without network access.</p>
+                    <div class="project-tags">
+                        <span>SPEECH-TO-TEXT</span>
+                        <span>TEXT-TO-SPEECH</span>
+                        <span>OFFLINE EMERGENCY HELP</span>
+                        <span>FALLBACK TEXTS</span>
+                        <span>STUDENT PROTOTYPE</span>
+                    </div>
+                    <div class="project-footer">
+                        <span class="project-status">STATUS: PROTOTYPE / IN ACTIVE DEVELOPMENT</span>
+                        <span class="project-arrow" aria-hidden="true">↗</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- CONTACT LINKS -->
+        <section class="contact-section" id="contact" aria-labelledby="contactTitle">
+            <div class="contact-heading">
+                <span>THE INTERNET CAN FIND ME HERE.</span>
+                <span>LET'S KEEP IN TOUCH ↘</span>
+            </div>
+            <div class="contact-title-row">
+                <h2 class="contact-title" id="contactTitle">Let's <em>connect.</em></h2>
+                <p class="contact-aside">Open to ideas, collaborations and interesting conversations.</p>
+            </div>
+            <div class="social-cube-grid">
+                <a class="social-object social-github" href="https://github.com/nethra-btw" target="_blank" rel="noopener noreferrer" aria-label="Visit Nethra on GitHub">
+                    <span class="social-object-top">01 / CODE</span><span class="social-object-icon" aria-hidden="true">⌘</span><strong>GITHUB</strong><span class="social-object-bottom">THINGS I'M BUILDING ↗</span>
+                </a>
+                <a class="social-object social-linkedin" href="https://www.linkedin.com/in/nethra-ss-63bb98403/" target="_blank" rel="noopener noreferrer" aria-label="Visit Nethra on LinkedIn">
+                    <span class="social-object-top">02 / CONNECT</span><span class="social-object-icon linkedin-mark" aria-hidden="true">in</span><strong>LINKEDIN</strong><span class="social-object-bottom">MY PROFESSIONAL CORNER ↗</span>
+                </a>
+                <a class="social-object social-email" href="mailto:ssnethra2607@gmail.com" aria-label="Email Nethra">
+                    <span class="social-object-top">03 / SAY HELLO</span><span class="social-object-icon" aria-hidden="true">✉</span><strong>EMAIL</strong><span class="social-object-bottom">DROP A LITTLE NOTE ↗</span>
+                </a>
+            </div>
+            <div class="contact-bottom">
+                <span>COIMBATORE, INDIA</span>
+                <span>MADE WITH CURIOSITY</span>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <span>AN ONGOING WORK IN PROGRESS.</span>
+            <span>© 2026 NETHRA SS.</span>
+            <a href="#top">BACK TO TOP ↑</a>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
